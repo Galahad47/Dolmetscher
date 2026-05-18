@@ -5,30 +5,25 @@ __pycache__/
 *.pyo
 *.pyd
 .Python
+env/
 venv/
 .venv/
+.ENV
+.ENV.local
 .env
 .env.local
 .env.*
-
-# Testing
-.coverage
-htmlcov/
-.coverage.*
-.noserc
+pip-log.txt
+pip-delete-this-directory.txt
 .tox/
-
-# IDE
-.vscode/
-.idea/
-*.swp
-*.swo
-*.tmp
-
-# Logs
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
 *.log
-
-# OS
+.git/modules/
 .DS_Store
 Thumbs.db
 ```
